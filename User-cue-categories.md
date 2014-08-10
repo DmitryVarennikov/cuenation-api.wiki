@@ -1,4 +1,5 @@
 [Obtain cue categories user subscribed on](#Obtain cue categories user subscribed on)
+[Subscribe user for given categories](#Subscribe user for given categories)
 
 ### Obtain cue categories user subscribed on
 
