@@ -1,4 +1,4 @@
-**Common error response**
+**Common error response example**
 
 ```json
 {
