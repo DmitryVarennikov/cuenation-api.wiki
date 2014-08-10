@@ -1,4 +1,4 @@
-### Obtaining user cues
+### Obtain cues user subscribed on
 
 **Request**
 
