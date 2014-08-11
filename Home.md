@@ -44,6 +44,8 @@ Content-Type: application/hal+json
 
 ### Unsupported Media Type
 
+`Content type: application/json` is expected
+
 **Response headers**
 
 ```
