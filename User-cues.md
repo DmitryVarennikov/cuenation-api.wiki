@@ -38,7 +38,7 @@ Content-Type: application/hal+json
   }
 }
 ```
-**Error response headers**
+**Error response headers** (*user was not found*)
 ```
 HTTP/1.1 404 Not Found
 ```
