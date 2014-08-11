@@ -15,7 +15,13 @@ Content-Type: application/hal+json
   "_links":{
     "self":{
       "href":"http://localhost:8080/user-tokens/a20f45eb-5edc-44d4-a91a-7fa3554a091b"
-    }
+    },
+    "userCueCategories":{
+      "href":"http://localhost:8080/user-tokens/a20f45eb-5edc-44d4-a91a-7fa3554a091b/categories"
+    },
+    "userCues":{
+      "href":"http://localhost:8080/user-tokens/a20f45eb-5edc-44d4-a91a-7fa3554a091b/cues"
+    },
   },
   "token":"a20f45eb-5edc-44d4-a91a-7fa3554a091b"
 }
