@@ -51,7 +51,12 @@ HTTP/1.1 404 Not Found
 
 `PUT /user-tokens/{token}/cues`
 ```json
-
+{
+  "ids":[
+    "53e3f55779261ba4e6388282",
+    "53e3f55779261ba4e638844e"
+  ]
+}
 ```
 
 **Success response headers**
