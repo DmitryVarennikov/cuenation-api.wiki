@@ -9,6 +9,7 @@
 HTTP/1.1 200 OK
 Content-Type: application/hal+json
 ```
+
 **Success response body**
 ```json
 {
@@ -43,3 +44,19 @@ Content-Type: application/hal+json
 ```
 HTTP/1.1 404 Not Found
 ```
+
+### Mark cues user subscribed on as viewed
+
+**Request**
+
+`PUT /user-tokens/{token}/cues`
+```json
+
+```
+
+**Success response headers**
+```
+HTTP/1.1 200 OK
+Content-Type: application/hal+json
+```
+
