@@ -62,6 +62,6 @@ HTTP/1.1 404 Not Found
 **Success response headers**
 ```
 HTTP/1.1 200 OK
-Content-Type: application/hal+json
+Content-Length: 0
 ```
 
