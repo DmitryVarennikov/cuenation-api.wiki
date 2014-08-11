@@ -1,5 +1,12 @@
 ### Server error response example
 
+**Response headers**
+
+```
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/hal+json
+```
+
 **Response body**
 
 ```json
