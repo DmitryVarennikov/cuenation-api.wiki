@@ -14,11 +14,15 @@ Content-Type: application/hal+json
 **Success response body**
 
 ```json
-[
-  {
-    "id":"53e3f55779261ba4e6388443",
-    "name":"Uncontrolled Environment",
-    "link":"http://cuenation.com/?page=cues&folder=uncontrolledenvironment"
+{  
+  "_embedded":{  
+    "cueCategories":[  
+      {  
+        "id":"53e3f55779261ba4e6388256",
+        "name":"A State of Trance",
+        "link":"http://cuenation.com/?page=cues&folder=asot"
+      }
+    ]
   }
-]
+}
 ```
