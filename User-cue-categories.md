@@ -16,7 +16,7 @@ Content-Type: application/hal+json
 ```json
 {
   "_embedded":{
-    "userCategoryResourceList":[
+    "cueCategories":[
       {
         "id":"53e3f55779261ba4e6388282",
         "name":"BBC Radio 1's Residency",
