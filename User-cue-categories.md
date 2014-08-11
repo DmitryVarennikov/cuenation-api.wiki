@@ -36,7 +36,7 @@ Content-Type: application/json
 `PUT /user-tokens/{token}/categories`
 ```json
 {
-  "category_ids":[
+  "ids":[
     "53e3f55779261ba4e6388282",
     "53e3f55779261ba4e638844e"
   ]
