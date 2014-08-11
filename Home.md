@@ -41,3 +41,25 @@ Content-Type: application/hal+json
   "path":"{url}"
 }
 ```
+
+### Unsupported Media Type
+
+**Response headers**
+
+```
+HTTP/1.1 415 Unsupported Media Type
+Content-Type: application/hal+json
+```
+
+**Response body**
+
+```json
+{
+  "timestamp":1407801358938,
+  "status":415,
+  "error":"Unsupported Media Type",
+  "exception":"org.springframework.web.HttpMediaTypeNotSupportedException",
+  "message":"Content type '*/*;charset=UTF-8' not supported",
+  "path":"{url}"
+}
+```
