@@ -14,13 +14,22 @@ Content-Type: application/hal+json
 **Success response body**
 
 ```json
-[
-  {
-    "id":"53e3f55779261ba4e6388443",
-    "name":"Uncontrolled Environment",
-    "link":"http://cuenation.com/?page=cues&folder=uncontrolledenvironment"
+{
+  "_embedded":{
+    "userCategoryResourceList":[
+      {
+        "id":"53e3f55779261ba4e6388282",
+        "name":"BBC Radio 1's Residency",
+        "link":"http://cuenation.com/?page=cues&folder=bbcradio1residency"
+      },
+      {
+        "id":"53e3f55779261ba4e638844e",
+        "name":"Various Sets",
+        "link":"http://cuenation.com/?page=cues&folder=various"
+      }
+    ]
   }
-]
+}
 ```
 
 ### Subscribe user for given categories
