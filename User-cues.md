@@ -23,7 +23,7 @@ Content-Type: application/hal+json
     }
   },
   "_embedded":{
-    "userCueResourceList":[
+    "userCues":[
       {
         "id":"53e6f2f1837125a9f614a0cd",
         "title":"Ace Ventura - The Dance Temple (2014-08-02)",
