@@ -24,6 +24,7 @@ Content-Type: application/hal+json
   "_embedded":{
     "userCueResourceList":[
       {
+        "id":"53e6f2f1837125a9f614a0cd",
         "title":"Ace Ventura - The Dance Temple (2014-08-02)",
         "link":"http://cuenation.com?page=tracklist&folder=promos&filename=AV+BOOM+2014+SET+MP3.cue",
         "createdAt":1407570774000
