@@ -42,7 +42,7 @@ Content-Type: application/hal+json
 }
 ```
 
-### Unsupported Media Type
+### Unsupported Media Type response example
 
 `Content type: application/json` is expected
 
