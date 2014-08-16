@@ -15,7 +15,6 @@ Content-Type: application/hal+json
 
 ```json
 {
-{
   "_links":{
     "self":{
       "href":"http://localhost:8080/user-tokens/29421d33-056d-4734-a94b-5eea5fa80bfd/categories"
