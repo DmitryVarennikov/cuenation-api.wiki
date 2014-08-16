@@ -14,7 +14,12 @@ Content-Type: application/hal+json
 **Success response body**
 
 ```json
-{  
+{
+  "_links":{
+    "self":{
+      "href":"http://localhost:8080/cue-categories"
+    }
+  },
   "_embedded":{  
     "cueCategories":[  
       {  
