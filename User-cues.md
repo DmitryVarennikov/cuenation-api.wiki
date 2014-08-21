@@ -11,6 +11,7 @@ Content-Type: application/hal+json
 ```
 
 **Success response body**
+
 **!IMPORTANT: `_embedded` section is omitted when there are no entries**
 ```json
 {
