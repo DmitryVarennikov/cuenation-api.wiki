@@ -6,6 +6,7 @@
 
 **Success response headers**
 
+**!IMPORTANT:** `_embedded` section is omitted when there are no entries
 ```
 HTTP/1.1 200 OK
 Content-Type: application/hal+json
