@@ -2,7 +2,7 @@
 
 **Request**
 
-`GET /user-tokens/{token}/cues`
+`GET /user-tokens/{token}/cues?page=1&size=20`
 
 **Success response headers**
 ```
