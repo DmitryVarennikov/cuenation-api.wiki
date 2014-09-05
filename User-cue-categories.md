@@ -23,10 +23,11 @@ Content-Type: application/hal+json
   },
   "_embedded":{
     "userCueCategories":[
-      {
-        "id":"53e3f55779261ba4e6388282",
-        "name":"BBC Radio 1's Residency",
-        "link":"http://cuenation.com/?page=cues&folder=bbcradio1residency"
+      {  
+        "id":"53e3f55779261ba4e6388256",
+        "name":"A State of Trance",
+        "host":"with Armin van Buuren",
+        "link":"http://cuenation.com/?page=cues&folder=asot"
       },
       {
         "id":"53e3f55779261ba4e638844e",
