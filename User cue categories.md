@@ -32,6 +32,7 @@ Content-Type: application/hal+json
       {
         "id":"53e3f55779261ba4e638844e",
         "name":"Various Sets",
+        "host":null,
         "link":"http://cuenation.com/?page=cues&folder=various"
       }
     ]
