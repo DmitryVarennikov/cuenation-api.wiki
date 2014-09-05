@@ -26,7 +26,7 @@ Content-Type: application/hal+json
       {  
         "id":"53e3f55779261ba4e6388256",
         "name":"A State of Trance",
-        "name":"with Armin van Buuren",
+        "host":"with Armin van Buuren",
         "link":"http://cuenation.com/?page=cues&folder=asot"
       }
     ]
