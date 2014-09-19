@@ -2,13 +2,20 @@
 
 **Request**
 
+**NOTICE:** To reduce bandwidth utilization use `ETag` + `If-None-Match`
+
 `GET /cue-categories`
+
+**Request headers**
+
+`If-None-Match: d336663c830f6743a2ff2edca4dd3a79`
 
 **Success response headers**
 
 ```
-HTTP/1.1 200 OK
+HTTP/1.1 200|304 OK
 Content-Type: application/hal+json
+ETag: d336663c830f6743a2ff2edca4dd3a79
 ```
 
 **Success response body**
